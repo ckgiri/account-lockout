@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Locked out now](#locked-out-right-now) · [Appeals by company](#appeals-by-company) · [What to write](#what-to-write) · [If they say no](#if-they-say-no) · [Prepare in one hour](#prepare-in-one-hour) · [For businesses](#if-you-run-a-business) · [Questions](#questions-people-ask)
+[Locked out now](#locked-out-right-now) · [Forgot or hacked](#forgot-your-password-or-got-hacked) · [Appeals: 20 companies](#appeals-20-companies) · [What to write](#what-to-write) · [While you wait](#while-you-wait) · [If they say no](#if-they-say-no) · [Prepare](#prepare-in-one-hour) · [For businesses](#if-you-run-a-business) · [Questions](#questions-people-ask) · [References](#references)
 
 </p>
 
@@ -23,52 +23,128 @@ Your email address is the key to almost everything else. Your bank writes to it.
 
 So when one company closes one account, you can lose ten things at once. It can happen by mistake, and it can be hard to reach a person who will help.
 
-This page has two halves. If you are locked out today, start right here. If you are not, skip to [Prepare in one hour](#prepare-in-one-hour). That hour is worth more than any appeal.
+**Where should you start?**
+
+- **I am locked out today.** Start with the next section and go down the page.
+- **I forgot my password, or someone stole my account.** Go to [Forgot your password, or got hacked?](#forgot-your-password-or-got-hacked)
+- **Everything is fine.** Go to [Prepare in one hour](#prepare-in-one-hour). That hour is worth more than any appeal.
+
+**Four words you will meet**
+
+| Word | What it means |
+|---|---|
+| **Appeal** | Asking the company to look at its decision again |
+| **Account recovery** | Proving that the account is yours, usually after a lost password or phone |
+| **Two-step login** | A password plus a second check, such as a code on your phone. Also called 2FA or MFA |
+| **Backup codes** | One-time codes you save in advance, for the day your phone is lost |
 
 ## Locked out right now
 
-**First, find out which problem you have.** The fix is different for each one.
+### First, find out which problem you have
+
+Read the message on your screen slowly. The fix is different for each one.
 
 | What you see | What happened | What to do |
 |---|---|---|
-| "Wrong password", or the code goes to an old phone | You cannot prove it is you | Use the company's account recovery page. This is not an appeal |
-| Messages you did not send, or a changed password | Someone else got in | Use the company's "hacked account" page |
-| "Disabled", "suspended", "locked" or "banned" | The company closed the door | Appeal. Keep reading |
+| "Wrong password", or the code goes to an old phone | You cannot prove it is you | [Recover the account](#forgot-your-password-or-got-hacked). An appeal will not help |
+| Messages you did not send, or a changed password | Someone else got in | [Use the "hacked" page](#forgot-your-password-or-got-hacked), today |
+| "Disabled", "suspended", "restricted" or "banned" | The company closed the door | [Appeal](#appeals-20-companies) |
 | "Payment overdue" | An unpaid bill | Pay it first, then ask for the account back |
+| "Confirm your age" or "Confirm your identity" | The company wants proof | Follow the steps on the screen. This is often the quickest one to fix |
 
-**Then do these things, in this order.**
+### Then do these six things, in this order
 
 1. **Take a screenshot** of the message, with the date and any case number.
-2. **Do not delete the app or sign out** on devices that still work. You may still be able to see and save things there.
-3. **Save what you can.** Some companies let you download your data even while the account is closed.
+2. **Stay signed in** where you still can. Do not sign out or delete the app. An old tablet or laptop may still show your mail and photos.
+3. **Save what you can.** Copy photos, contacts and important mails from those devices. Some companies also let you download your data while the account is closed.
 4. **Protect your other accounts.** Make a list of everything that uses the closed email address. Change the address on each one while you are still signed in. Start with your bank, your phone company and your website address.
-5. **Write down the deadline.** Some companies give you 30 days, others 180.
+5. **Write down the deadline.** It can be 30 days, 180 days or a year.
 6. **Send one good appeal.** Some companies count your attempts, and sending the same request again can slow things down.
 
 > [!WARNING]
-> **Nobody can sell you your account back.** People who offer to "unlock" accounts for a fee are very often scammers, and they look for people who post about being locked out. Never share a password or a login code with anyone.
+> **Nobody can sell you your account back.** People who offer to "unlock" accounts for a fee are very often scammers, and they look for people who post about being locked out. [Snapchat](https://help.snapchat.com/hc/en-us/articles/17988958753684-How-to-Submit-an-Appeal) and [WhatsApp](https://faq.whatsapp.com/465883178708358) both say that only their own process works. Never share a password or a login code with anyone.
 
-## Appeals by company
+## Forgot your password, or got hacked?
 
-Checked on 28 December 2026. Companies change these rules, so trust the message you received over this table.
+This is a different road from an appeal. Nobody has judged you. You only need to show that the account is yours.
 
-| Company | Where to appeal | Good to know |
+| Company | I cannot sign in | Someone got into my account |
 |---|---|---|
-| **Google** | Sign in as usual and follow the appeal steps. [Official page](https://support.google.com/accounts/answer/40695) | For some problems, Google reads only 2 appeals. You may be able to download data while you are locked out |
-| **Apple** | Follow the steps on the alert, such as Request Access. [Official page](https://support.apple.com/en-us/102640) | Forgot your password? That is [account recovery](https://support.apple.com/en-us/118574). It can take several days, and asking again can make it longer |
-| **Microsoft** | Sign in and follow the link that starts with aka.ms. [Official page](https://support.microsoft.com/en-us/account-billing/account-has-been-locked-805e8b0d-4141-29b2-7b65-df6ff6c9ce27) | Send the form once. More requests can slow the answer |
-| **Facebook** | Log in and follow the steps. [Official page](https://www.facebook.com/help/103873106370583) | You usually have 180 days, but this can differ by region. After that, or after a "no", the account is closed for good |
-| **Instagram** | Log in and look for the review option. [Official page](https://help.instagram.com/366993040048856) | Use the deadline shown on your screen |
-| **WhatsApp** | Open the app and tap Request review. [Official page](https://faq.whatsapp.com/465883178708358) | No such button means the ban is final. You cannot see your chats or backups during a ban |
-| **X** | Log in, or send an appeal. [Official page](https://help.x.com/en/managing-your-account/suspended-x-accounts) | Sometimes it only wants you to confirm a phone number or email address |
-| **GitHub** | Use the appeal form. [Official page](https://docs.github.com/en/site-policy/acceptable-use-policies/github-appeal-and-reinstatement) | You have up to 6 months. A person decides, not a computer |
-| **Amazon Web Services** | Pay any unpaid bill, then contact support. [Official page](https://repost.aws/knowledge-center/reactivate-suspended-account) | You have 30 days before the account is closed. Later, everything in it is deleted |
+| **Google** | [Recover your account](https://g.co/recover) | [Hacked account help](https://support.google.com/accounts/answer/6294825) |
+| **Apple** | [Reset your password](https://iforgot.apple.com/) | [Compromised account help](https://support.apple.com/en-us/102560) |
+| **Microsoft** | [Recovery form](https://account.live.com/acsr) | [Hacked account help](https://support.microsoft.com/en-us/account-billing/how-to-recover-a-hacked-or-compromised-microsoft-account-24ca907d-bcdf-a44b-4656-47f0cd89c245) |
+| **Facebook** | [Find your account](https://www.facebook.com/login/identify) | [Hacked account page](https://www.facebook.com/hacked) |
+| **Instagram** | [Login help](https://www.instagram.com/hacked/) | [Same page](https://www.instagram.com/hacked/) |
+
+For other companies, the US consumer agency keeps [a list of recovery pages](https://consumer.ftc.gov/consumer-alerts/2024/10/email-or-social-media-hacked-heres-what-do).
+
+**Tips that help**
+
+- Use a phone or computer you have used with this account before, at home, on your usual internet connection.
+- Answer every question you can. For an old password, give the closest one you remember.
+- Microsoft's form does not work if two-step login is on. You need your second check or your recovery code.
+- Apple makes you wait, sometimes for several days. [Calling them does not make it faster](https://support.apple.com/en-us/118574).
+
+**Once you are back in:** change the password, sign out all other devices, and check that the recovery phone and email are still yours. Then look in your email settings for forwarding rules you did not make, because a thief can use one to keep reading your mail. Tell your friends to ignore strange messages from you.
+
+## Appeals: 20 companies
+
+Checked on 28 December 2026. Companies change these rules, so trust the message you received over these tables.
+
+### Email, phone and computer accounts
+
+| Company | How to appeal | Good to know |
+|---|---|---|
+| **[Google](https://support.google.com/accounts/answer/40695)** (Gmail, Photos, Drive) | Sign in as usual and follow the appeal steps | For some problems, Google reads only 2 appeals. You may be able to download data while you are locked out |
+| **[Apple](https://support.apple.com/en-us/102640)** (iCloud, App Store) | Tap Request Access on the alert | The request can be refused. Apple then suggests a new account |
+| **[Microsoft](https://support.microsoft.com/en-us/account-billing/account-has-been-locked-805e8b0d-4141-29b2-7b65-df6ff6c9ce27)** (Outlook, OneDrive, Xbox) | Sign in and follow the link that starts with aka.ms | Send the form once. More requests can slow the answer |
+
+### Social media and chat
+
+| Company | How to appeal | Good to know |
+|---|---|---|
+| **[Facebook](https://www.facebook.com/help/103873106370583)** | Log in and follow the steps | You usually have 180 days, but this can differ by region. After that, or after a "no", the account is closed for good |
+| **[Instagram](https://help.instagram.com/366993040048856)** | Log in and look for the review option | Use the deadline shown on your screen |
+| **[WhatsApp](https://faq.whatsapp.com/465883178708358)** | Open the app and tap Request review | No such button means the ban is final. You cannot see chats or backups during a ban |
+| **[YouTube](https://support.google.com/youtube/answer/2802168)** | Sign in to YouTube Studio and press Start Appeal | You have 1 year and at most 2 appeals |
+| **[TikTok](https://support.tiktok.com/en/safety-hc/account-and-user-safety/content-violations-and-bans)** | Log in and follow the notice | You can also ask for your data there. [Age bans](https://support.tiktok.com/en/safety-hc/account-and-user-safety/underage-appeals-on-tiktok) have short deadlines: 23 days in the US, 180 in Europe, 113 elsewhere |
+| **[X](https://help.x.com/en/managing-your-account/suspended-x-accounts)** | Log in, or send an appeal | Sometimes it only wants you to confirm a phone number or email address |
+| **[LinkedIn](https://www.linkedin.com/help/linkedin/answer/a1340522)** | Log in and follow the steps | It often asks for [a photo of your ID](https://www.linkedin.com/help/linkedin/answer/a1342692). A blurry photo or an expired ID can fail |
+| **[Reddit](https://support.reddithelp.com/hc/en-us/articles/360045734511-My-account-was-banned-for-violating-Reddit-Rules)** | Log in and open reddit.com/appeals | You have 6 months. The general help form does not accept appeals |
+| **[Snapchat](https://help.snapchat.com/hc/en-us/articles/17988958753684-How-to-Submit-an-Appeal)** | Open the app, log in and tap Appeal Decision | You get one appeal. The answer can take 30 days |
+| **[Discord](https://discord.com/safety/360043712172-how-you-can-appeal-our-actions)** | In the app: User Settings, My Account, Standing. Pick the problem and press "Let us know" | You appeal one decision at a time |
+| **[Telegram](https://telegram.org/faq_spam)** | For a spam limit, write to [SpamBot](https://t.me/SpamBot) inside Telegram | A first limit usually ends by itself after a few days |
+
+### Work, money and tools
+
+| Company | How to appeal | Good to know |
+|---|---|---|
+| **[PayPal](https://www.paypal.com/us/cshelp/article/how-do-i-remove-a-limitation-from-my-account-help535)** | Open the Resolution Center and finish every step | Phone support usually cannot lift a limit. Your money can be held for up to 180 days, sometimes longer |
+| **[Stripe](https://support.stripe.com/questions/why-was-my-stripe-account-closed)** | Use the form in the closing email | Stripe can [hold payouts for up to 120 days](https://stripe.com/en-de/legal/unacceptable-risk-policy), then it reviews them |
+| **[Amazon sellers](https://sellercentral.amazon.com/seller-forums/discussions/t/1548523b-96be-4bcc-a7da-fc97953bdc2a)** | Seller Central, Performance, Account Health, Reactivate your account | Send exactly the papers the notice names. Names and addresses must match on all of them |
+| **[Amazon Web Services](https://repost.aws/knowledge-center/reactivate-suspended-account)** | Pay any unpaid bill, then contact support | You have 30 days before the account is closed. Later, everything in it is deleted |
+| **[GitHub](https://docs.github.com/en/site-policy/acceptable-use-policies/github-appeal-and-reinstatement)** | Use the appeal form | You have up to 6 months. A person decides, not a computer |
+| **[OpenAI](https://help.openai.com/en/articles/10562188)** (ChatGPT) | Use the link in the email you received | No email? The help page has another form |
+
+**More places:** [Google Play for app makers](https://support.google.com/googleplay/android-developer/answer/16659089) (180 days), [Apple for app makers](https://developer.apple.com/contact/app-store/?topic=appeal) and [Claude](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals).
+
+**Your company is not here?** Search for its name plus "account suspended appeal", and open only a result on the company's own website. Adverts at the top of a search can be fake.
 
 **Is it a work or school account?** Ask the person who looks after computers there. They can often fix it, and the company behind the account usually sends you back to them anyway.
 
 ## What to write
 
 The person reading your appeal may have very little time. Make it short, calm and easy to check.
+
+**Have these ready first**
+
+- Your username, and the email address or phone number on the account
+- The date it closed, and the exact words of the message
+- Roughly when you opened the account
+- A receipt, if you ever paid for anything there
+- For a business: the registration paper and proof of address
+
+**A letter you can copy**
 
 > **Subject:** Appeal for account [your username or email]
 >
@@ -85,6 +161,25 @@ The person reading your appeal may have very little time. Make it short, calm an
 > Thank you,
 > [Your name and a working email address]
 
+**The same letter, filled in** (Maya is made up)
+
+> **Subject:** Appeal for account maya.bakes
+>
+> Hello,
+>
+> My account maya.bakes was closed on 3 December. The message said: "Your account does not follow our rules on spam".
+>
+> I believe this is a mistake. On 2 December I sent the same message to 40 customers, to tell them that my shop was closed for the holidays. All of them had ordered from me before.
+>
+> I have had this account since 2019 and I use it for my bakery. I have attached a screenshot of the message and one order.
+>
+> Please review the decision. If you keep it, please tell me which rule I broke and what I can do next.
+>
+> Thank you,
+> Maya, maya@example.com
+
+Why it works: it names the rule, gives a reason that can be checked, and asks one clear question.
+
 **Do**
 
 - Copy the exact reason they gave you, and answer that reason only.
@@ -97,20 +192,38 @@ The person reading your appeal may have very little time. Make it short, calm an
 - Guess. If you do not know why it happened, say that.
 - Send your ID or bank card by email. Upload documents only on the company's own website, after you sign in there.
 
+## While you wait
+
+| When | What to do |
+|---|---|
+| **Day 1** | Send your appeal. Save the case number and a copy of what you wrote |
+| **Days 1 to 3** | Move your bank, phone company, work and family to another email address |
+| **Every few days** | Check your spam folder. The answer may be there |
+| **After 2 weeks** | No answer? Reply to the same email or case. Do not start a new one |
+| **A week before the deadline** | Look at the next section, and use your last options in time |
+
+**Tell the people who need to reach you.** A short message is enough: "I lost my old email address. Please use this one. If the old one asks you for money, it is not me."
+
+**Watch your money.** Check your bank statement for subscriptions you can no longer open.
+
 ## If they say no
 
 You still have some options. None of them is a promise.
 
-1. **Ask for your data.** In many countries, a company must give you a copy of your personal data, even if it does not want you as a customer. Search the company's site for "privacy request".
+1. **Ask for your data.** In many countries, a company must give you a copy of your personal data, even if it does not want you as a customer. Search the company's site for "privacy request". You can write this:
+
+   > Please send me a copy of all personal data you hold about me, linked to the account [username or email]. I no longer have access to the account, so I cannot download it myself.
+
+   In the European Union and the United Kingdom, they normally have [one month to answer](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/), and it is usually free.
 2. **Use the law where you live.**
-   - **European Union:** online platforms such as social networks must let you complain for free for [at least six months](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html). A computer alone may not decide your complaint. You can also ask an [independent dispute body](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement), usually free or cheap. The company has to take part, but it does not have to accept the result. Very small companies are not covered.
+   - **European Union:** online platforms such as social networks must let you complain for free for [at least six months](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html). A computer alone may not decide your complaint. You can also ask an [independent dispute body](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement), usually free or cheap. The company has to take part, but it does not have to accept the result. Small companies are not covered. If a platform ignores these rules, tell the [Digital Services Coordinator](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs) in your country.
    - **India:** complain to the company's Grievance Officer first. If the answer is bad, or there is no answer in 30 days, you have 30 days to go to the government's [Grievance Appellate Committee](https://gac.gov.in/). It is online.
    - **Elsewhere:** try your consumer protection office or your data protection office.
 3. **Send a letter.** A paper letter to the company's legal address sometimes reaches a different team.
 4. **Tell your story in public.** This has worked for some people. Leave out your ID, your email address and your case details, because scammers read those posts too.
 5. **Talk to a lawyer** if your income depends on the account.
 
-Then make the list from step 4 above your main job. Moving your other accounts to a new address is work you control.
+Then make moving your other accounts your main job. You cannot control the company's answer, but you can control this.
 
 ## Prepare in one hour
 
@@ -119,7 +232,8 @@ You need a cup of tea and your phone.
 **The first 20 minutes: a second way in**
 
 - [ ] Add a recovery phone number and a recovery email address. Use an email from a different company.
-- [ ] Print your backup codes, the one-time codes that work when your phone does not. Keep them at home, on paper.
+- [ ] Print your backup codes and keep them at home, on paper. Here is [how to get them from Google](https://support.google.com/accounts/answer/1187538).
+- [ ] On an iPhone, choose a [recovery contact](https://support.apple.com/en-us/102641). This is a person who can help you get back in.
 - [ ] Add a second device or a security key to your most important account.
 - [ ] Keep your passwords in a password manager, and make sure you can open it without your main email address.
 
@@ -136,6 +250,16 @@ You need a cup of tea and your phone.
 - [ ] Give your bank and phone company a second way to reach you.
 - [ ] Think about using your own domain name for email, like you@yourname.com. If your email company closes your account, you can take the address to another one.
 - [ ] Tell one person you trust where the paper codes are.
+- [ ] Decide who gets your photos and files if something happens to you. Google calls this [Inactive Account Manager](https://support.google.com/accounts/answer/3036546), and Apple calls it a [Legacy Contact](https://support.apple.com/en-us/102631).
+
+**How not to get locked out in the first place**
+
+- Read the warnings. A first warning is often the last quiet chance to fix something.
+- Do not send the same message to many people who did not ask for it.
+- Do not buy followers, or use apps that click and post for you.
+- Use your real name and birthday where the rules ask for them.
+- Pay with a card that is still valid.
+- Keep work and private life in two accounts, so one problem does not close both.
 
 **Now test it.** Pretend your main email account is gone. Could you still reach your bank, your photos and your passwords? Every "no" is your next job.
 
@@ -167,6 +291,18 @@ No. Send one complete appeal. Write again only if you have something new to say.
 **I pay for the account. Do they have to help me?**
 Paying often gives you a support team, so try that door as well. It does not always protect you from being closed.
 
+**They never told me why. What can I do?**
+Say in your appeal that you do not know the reason, and ask for it. In the European Union, online platforms must normally tell you why they closed your account.
+
+**Someone hacked me, and then the account was closed for what they did.**
+Write that in the first line of your appeal. Give the date it started, and add proof, such as the email that said your password was changed.
+
+**What happens to my photos if I do nothing?**
+They can be deleted. Google says a disabled account is considered for deletion if you take no further action. Do not wait.
+
+**Does "Sign in with Google" still work after my Google account is closed?**
+No. Open each of those services, choose "forgot password", and use an email address you can still read. If that is the closed address, write to their support team.
+
 **I broke the rules. Is it over?**
 Not always. GitHub, for example, may reopen an account when the owner fixes the problem and agrees to follow the rules.
 
@@ -175,17 +311,32 @@ Possibly. Check your bank statement, and ask the company to stop the payments. A
 
 ## References
 
-**Official help pages**
+**Official help: closed accounts**
 
-- Google: [your account is disabled](https://support.google.com/accounts/answer/40695) and [download your data](https://support.google.com/accounts/answer/3024190)
-- Apple: [locked accounts](https://support.apple.com/en-us/102640), [account recovery](https://support.apple.com/en-us/118574) and [your data](https://support.apple.com/en-us/102283)
+- Google: [your account is disabled](https://support.google.com/accounts/answer/40695) and [YouTube channel terminations](https://support.google.com/youtube/answer/2802168)
+- Apple: [locked accounts](https://support.apple.com/en-us/102640) and [what to expect during account recovery](https://support.apple.com/en-us/118574)
+- Microsoft: [your account has been locked](https://support.microsoft.com/en-us/account-billing/account-has-been-locked-805e8b0d-4141-29b2-7b65-df6ff6c9ce27)
 - WhatsApp: [about account bans](https://faq.whatsapp.com/465883178708358)
+- PayPal: [why is my account limited?](https://www.paypal.com/us/cshelp/article/why-is-my-paypal-account-limited-help534)
 - GitHub: [appeal and reinstatement](https://docs.github.com/en/site-policy/acceptable-use-policies/github-appeal-and-reinstatement)
+
+**Hacked accounts and safety**
+
+- [How to recover your hacked email or social media account](https://consumer.ftc.gov/articles/how-recover-your-hacked-email-or-social-media-account): US consumer agency, the FTC
+- [Recovering a hacked account](https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account): the UK's cyber security centre, step by step
+- [Protect your accounts with two-step login](https://www.cisa.gov/secure-our-world/turn-mfa): US cyber security agency
+- [What to do if you were scammed](https://consumer.ftc.gov/articles/what-do-if-you-were-scammed): for people who paid a fake "recovery" service
+
+**Save your data**
+
+- Google: [download your data](https://support.google.com/accounts/answer/3024190)
+- Apple: [see and copy your data](https://support.apple.com/en-us/102283) and [make copies of what is in iCloud](https://support.apple.com/en-us/108306)
 
 **Your rights**
 
-- European Union: [Digital Services Act, Article 20](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html) (on a private website) and [dispute bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement) (European Commission)
-- India: [Grievance Appellate Committee](https://gac.gov.in/)
+- European Union: [your right to complain, Article 20](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html) (on a private website), [independent dispute bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement) and [the office in your country](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs)
+- United Kingdom: [your right to get copies of your data](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/)
+- India: [Grievance Appellate Committee](https://gac.gov.in/) and [how it works](https://sflc.in/the-grievance-appellate-committee-establishment-and-working/), by a digital rights group
 - Domain names: [ICANN's questions and answers on moving a domain](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en)
 
 **Real stories**
