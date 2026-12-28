@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Locked out now](#locked-out-right-now) · [Forgot or hacked](#forgot-your-password-or-got-hacked) · [Appeals: 20 companies](#appeals-20-companies) · [What to write](#what-to-write) · [While you wait](#while-you-wait) · [If they say no](#if-they-say-no) · [Prepare](#prepare-in-one-hour) · [For businesses](#if-you-run-a-business) · [Questions](#questions-people-ask) · [References](#references)
+[Locked out now](#locked-out-right-now) · [Forgot or hacked](#forgot-your-password-or-got-hacked) · [Appeals: 20 companies](#appeals-20-companies) · [What to write](#what-to-write) · [While you wait](#while-you-wait) · [If they say no](#if-they-say-no) · [What has worked](#what-has-worked-for-other-people) · [Prepare](#prepare-in-one-hour) · [For businesses](#if-you-run-a-business) · [Questions](#questions-people-ask) · [References](#references)
 
 </p>
 
@@ -22,6 +22,15 @@
 Your email address is the key to almost everything else. Your bank writes to it. Your other accounts send password links to it. Your photos may sit behind the same login.
 
 So when one company closes one account, you can lose ten things at once. It can happen by mistake, and it can be hard to reach a person who will help.
+
+> [!TIP]
+> **Only have two minutes?**
+> 1. Take a screenshot of the message.
+> 2. Stay signed in on every device that still works.
+> 3. Move your bank to another email address.
+> 4. Do not pay anyone who offers to help.
+>
+> Then come back and read the rest.
 
 **Where should you start?**
 
@@ -49,6 +58,7 @@ Read the message on your screen slowly. The fix is different for each one.
 | "Wrong password", or the code goes to an old phone | You cannot prove it is you | [Recover the account](#forgot-your-password-or-got-hacked). An appeal will not help |
 | Messages you did not send, or a changed password | Someone else got in | [Use the "hacked" page](#forgot-your-password-or-got-hacked), today |
 | "Disabled", "suspended", "restricted" or "banned" | The company closed the door | [Appeal](#appeals-20-companies) |
+| "Copyright complaint" | Someone says you used their work | Answer that complaint in the app. It can be [a scam](#the-fake-copyright-trick) |
 | "Payment overdue" | An unpaid bill | Pay it first, then ask for the account back |
 | "Confirm your age" or "Confirm your identity" | The company wants proof | Follow the steps on the screen. This is often the quickest one to fix |
 
@@ -63,6 +73,14 @@ Read the message on your screen slowly. The fix is different for each one.
 
 > [!WARNING]
 > **Nobody can sell you your account back.** People who offer to "unlock" accounts for a fee are very often scammers, and they look for people who post about being locked out. [Snapchat](https://help.snapchat.com/hc/en-us/articles/17988958753684-How-to-Submit-an-Appeal) and [WhatsApp](https://faq.whatsapp.com/465883178708358) both say that only their own process works. Never share a password or a login code with anyone.
+
+### The fake copyright trick
+
+Some criminals send Instagram false copyright complaints about you. Your account is suspended, and then they ask for money to take the complaints back. [One account owner paid $50 and was attacked again right away](https://www.malwarebytes.com/blog/news/2026/09/copyright-scammers-get-instagram-accounts-suspended-and-demand-payment).
+
+- Do not pay. It tells them that you are willing to pay.
+- Look for the complaint inside the app. Do not trust links or screenshots that someone sends you.
+- Appeal the complaint in the app, and keep every message as proof.
 
 ## Forgot your password, or got hacked?
 
@@ -216,24 +234,40 @@ You still have some options. None of them is a promise.
 
    In the European Union and the United Kingdom, they normally have [one month to answer](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/), and it is usually free.
 2. **Use the law where you live.**
-   - **European Union:** online platforms such as social networks must let you complain for free for [at least six months](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html). A computer alone may not decide your complaint. You can also ask an [independent dispute body](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement), usually free or cheap. The company has to take part, but it does not have to accept the result. Small companies are not covered. If a platform ignores these rules, tell the [Digital Services Coordinator](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs) in your country.
+   - **European Union:** online platforms such as social networks must let you complain for free for [at least six months](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html). A computer alone may not decide your complaint. You can also ask an [independent dispute body](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement), usually free or cheap. One of them, [Appeals Centre Europe](https://www.appealscentre.eu/), is free. It covers Facebook, Instagram, Threads, TikTok, YouTube, Pinterest and Google Maps, and aims to answer within 90 days. The company has to take part, but it does not have to accept the result. Small companies are not covered. If a platform ignores these rules, tell the [Digital Services Coordinator](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs) in your country.
    - **India:** complain to the company's Grievance Officer first. If the answer is bad, or there is no answer in 30 days, you have 30 days to go to the government's [Grievance Appellate Committee](https://gac.gov.in/). It is online.
+   - **United States:** write to your [state attorney general](https://www.usa.gov/state-attorney-general) or your [state consumer office](https://www.usa.gov/state-consumer). Both take complaints for free. Some people also use small claims court, a simple court for small cases where you often do not need a lawyer.
    - **Elsewhere:** try your consumer protection office or your data protection office.
-3. **Send a letter.** A paper letter to the company's legal address sometimes reaches a different team.
+3. **Write to the legal department.** You do not have to be a lawyer. Look for the legal address in the company's terms. Say what happened, what you have already tried, and the one thing you want them to do. Give a date for the answer.
 4. **Tell your story in public.** This has worked for some people. Leave out your ID, your email address and your case details, because scammers read those posts too.
 5. **Talk to a lawyer** if your income depends on the account.
 
 Then make moving your other accounts your main job. You cannot control the company's answer, but you can control this.
 
+## What has worked for other people
+
+Nobody can give you honest odds, because most companies do not publish them. This is what we could find. The two US examples are mostly about hacked accounts, so a ban for breaking rules may be harder.
+
+| What people tried | What happened |
+|---|---|
+| **Small claims court** (US, against Meta) | A news site spoke to [five people who did it](https://www.engadget.com/how-small-claims-court-became-metas-customer-service-hotline-160224479.html). Three got at least one account back. Two cases were dismissed |
+| **State attorney general** (US) | [Some people got back in](https://www.engadget.com/41-state-attorneys-general-tell-meta-to-fix-their-customer-support-for-hacking-victims-184709904.html) after the office stepped in. In 2024, 41 of these offices asked Meta to do better |
+| **Independent dispute body** (EU) | Appeals Centre Europe disagreed with the platform in [about a quarter of 8,500 suspension cases](https://www.newsy-today.com/appeals-centre-europe-reports-65000-social-media-scam-disputes/), says one news report. Platforms [often do not share the details](https://www.appealscentre.eu/transparency-report-reveals-extent-of-scams-onsocial-media/) it needs, and they can ignore the result |
+| **Paying an "insider"** | One person [paid $5,000](https://www.propublica.org/article/instagram-fraudster-ban-influencer-accounts). The account came back for a short time, was closed again, and the seller disappeared |
+
+Even Meta's own review board, the Oversight Board, has [raised concerns](https://www.oversightboard.com/decision/bun-zhslvjo2/) about how accounts are closed there. It asked for clear reasons and a real chance to answer. So a refusal does not always mean that you did something wrong.
+
 ## Prepare in one hour
 
 You need a cup of tea and your phone.
+
+**Start with your email.** Researchers tested [71 websites](https://arxiv.org/abs/2306.09708) and found that on many of them, a person who can open your email can also switch off your second login check. Your email protects everything else, so protect it first.
 
 **The first 20 minutes: a second way in**
 
 - [ ] Add a recovery phone number and a recovery email address. Use an email from a different company.
 - [ ] Print your backup codes and keep them at home, on paper. Here is [how to get them from Google](https://support.google.com/accounts/answer/1187538).
-- [ ] On an iPhone, choose a [recovery contact](https://support.apple.com/en-us/102641). This is a person who can help you get back in.
+- [ ] Choose a recovery contact, a person who can help you get back in. [Google](https://support.google.com/accounts/answer/16590793) and [Apple](https://support.apple.com/en-us/102641) both offer this. Google makes you wait 7 days before it works, so you cannot add one on the bad day.
 - [ ] Add a second device or a security key to your most important account.
 - [ ] Keep your passwords in a password manager, and make sure you can open it without your main email address.
 
@@ -292,7 +326,7 @@ No. Send one complete appeal. Write again only if you have something new to say.
 Paying often gives you a support team, so try that door as well. It does not always protect you from being closed.
 
 **They never told me why. What can I do?**
-Say in your appeal that you do not know the reason, and ask for it. In the European Union, online platforms must normally tell you why they closed your account.
+Say in your appeal that you do not know the reason, and ask for it. In the European Union, the company must normally give you [a clear and specific reason](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_17.html).
 
 **Someone hacked me, and then the account was closed for what they did.**
 Write that in the first line of your appeal. Give the date it started, and add proof, such as the email that said your password was changed.
@@ -334,10 +368,18 @@ Possibly. Check your bank statement, and ask the company to stop the payments. A
 
 **Your rights**
 
-- European Union: [your right to complain, Article 20](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html) (on a private website), [independent dispute bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement) and [the office in your country](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs)
+- European Union: [your right to a reason, Article 17](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_17.html) and [your right to complain, Article 20](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_20.html) (both on a private website), [independent dispute bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement) and [the office in your country](https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs)
+- United States: [find your state attorney general](https://www.usa.gov/state-attorney-general) and [your state consumer office](https://www.usa.gov/state-consumer)
 - United Kingdom: [your right to get copies of your data](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/)
 - India: [Grievance Appellate Committee](https://gac.gov.in/) and [how it works](https://sflc.in/the-grievance-appellate-committee-establishment-and-working/), by a digital rights group
 - Domain names: [ICANN's questions and answers on moving a domain](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en)
+
+**Research and reports**
+
+- [Second login checks and what happens when you lose them](https://arxiv.org/abs/2306.09708): a study of 1,303 websites (2023)
+- [Appeals Centre Europe, third report](https://www.appealscentre.eu/transparency-report-reveals-extent-of-scams-onsocial-media/): October 2025 to September 2026
+- [The Oversight Board on closing accounts](https://www.oversightboard.com/decision/bun-zhslvjo2/): June 2026
+- [GitHub's own numbers on appeals](https://transparencycenter.github.com/appeals)
 
 **Real stories**
 
