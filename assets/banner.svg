@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Account Lockout. How to get back in, and how to be ready." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#0f2f35"/>
+<text x="60" y="140" font-size="60" font-weight="700" fill="#fff">Account</text><text x="60" y="208" font-size="60" font-weight="700" fill="#fff">Lockout</text>
+<text x="60" y="262" font-size="23" fill="#b9dde0">How to get back in, and how to be ready</text>
+<rect x="680" y="55" width="440" height="250" rx="16" fill="#fff"/>
+<text x="900" y="111" font-size="26" fill="#0f2f35" text-anchor="middle" font-weight="700">Your account is disabled</text>
+<text x="900" y="147" font-size="17" fill="#5d6f72" text-anchor="middle">Email, photos and logins included</text>
+<rect x="720" y="177" width="360" height="66" rx="12" fill="#f2a93b"/>
+<text x="900" y="219" font-size="25" fill="#0f2f35" text-anchor="middle" font-weight="700">START APPEAL</text>
+<text x="900" y="278" font-size="15" fill="#5d6f72" text-anchor="middle">or open the backup you made last month</text>
+</svg>

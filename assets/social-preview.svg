@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1280" height="640" fill="#0f2f35"/>
+<g font-size="96" font-weight="700" letter-spacing="-2" fill="#fff"><text x="80" y="236">Account</text><text x="80" y="336">Lockout</text></g>
+<g font-size="32" fill="#b9dde0"><text x="82" y="412">How to get back in,</text><text x="82" y="454">and how to be ready</text></g>
+<text x="82" y="560" font-size="26" fill="#f2a93b">github.com/ckgiri/account-lockout</text>
+<rect x="660" y="165" width="546" height="310" rx="20" fill="#fff"/>
+<text x="933" y="234" font-size="32" fill="#0f2f35" text-anchor="middle" font-weight="700">Your account is disabled</text>
+<text x="933" y="279" font-size="21" fill="#5d6f72" text-anchor="middle">Email, photos and logins included</text>
+<rect x="710" y="316" width="446" height="82" rx="15" fill="#f2a93b"/>
+<text x="933" y="368" font-size="31" fill="#0f2f35" text-anchor="middle" font-weight="700">START APPEAL</text>
+<text x="933" y="441" font-size="18.5" fill="#5d6f72" text-anchor="middle">or open the backup you made last month</text>
+</svg>
